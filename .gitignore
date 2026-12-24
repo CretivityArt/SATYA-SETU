@@ -1,0 +1,14 @@
+# Ignore specific files
+.env
+secrets.json
+
+# Ignore entire folders (end with a slash)
+node_modules/
+build/
+.vscode/
+storage/
+_pycache__/
+
+# Ignore all files with a specific extension
+*.log
+*.tmp
