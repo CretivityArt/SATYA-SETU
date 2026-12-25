@@ -1,5 +1,6 @@
 
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -105,7 +106,7 @@ def check_dependencies():
 # VIDEO METADATA
 # ==========================================
 
-def get_video_metadata(video_path: Path) -> dict:
+def get_video_metadata(video_path: Path) -> dict:   
 
     command = [
         "ffprobe",
@@ -169,8 +170,14 @@ def download_video(url: str, output_dir: Path) -> dict:
 
     output_dir.mkdir(parents=True, exist_ok=True)
 
+    # Remove stale downloads so a failed/previous run cannot be selected
+    # when yt-dlp is given a new URL.
+    for stale_path in output_dir.glob("source.*"):
+        if stale_path.is_file():
+            stale_path.unlink()
+
     options = {
-        "format": "best[ext=mp4]/best",
+        "format": "bestvideo+bestaudio/best",
         "outtmpl": str(output_dir / "source.%(ext)s"),
         "noplaylist": True,
         "quiet": True,
@@ -180,8 +187,33 @@ def download_video(url: str, output_dir: Path) -> dict:
         "retries": 2,
         "fragment_retries": 2,
         "merge_output_format": "mp4",
-        "overwrites": False,
+        "overwrites": True,
     }
+
+    cookies_file = os.getenv("YTDLP_COOKIES_FILE")
+    cookies_from_browser = os.getenv("YTDLP_COOKIES_FROM_BROWSER")
+
+    if cookies_file:
+        cookies_path = Path(cookies_file).expanduser()
+        if not cookies_path.is_file():
+            raise VideoProcessingError(
+                "YTDLP_COOKIES_FILE does not point to an existing cookies file."
+            )
+        options["cookiefile"] = str(cookies_path)
+
+    if cookies_from_browser:
+        browser_parts = [
+            part or None
+            for part in cookies_from_browser.split("|")
+        ]
+        browser = browser_parts[0]
+        if not browser:
+            raise VideoProcessingError(
+                "YTDLP_COOKIES_FROM_BROWSER must start with a browser name."
+            )
+        options["cookiesfrombrowser"] = tuple(
+            browser_parts[:4]
+        ) if len(browser_parts) > 1 else (browser,)
 
     try:
 
@@ -242,8 +274,17 @@ def download_video(url: str, output_dir: Path) -> dict:
         raise
 
     except Exception as error:
+        error_text = str(error)
+        if "Sign in to confirm you're not a bot" in error_text or "not a bot" in error_text:
+            raise VideoProcessingError(
+                "YouTube requires authentication in this environment. "
+                "Set YTDLP_COOKIES_FILE to a Netscape-format exported cookies "
+                "file, or YTDLP_COOKIES_FROM_BROWSER (for example "
+                "'chrome' or 'chrome|Profile 1'). Restart the backend after "
+                "setting the variable."
+            ) from error
         raise VideoProcessingError(
-            f"Video download failed: {error}"
+            f"Video download failed: {error_text}"
         ) from error
 
 
@@ -354,6 +395,9 @@ def process_video_url(url: str) -> dict:
 
     # Download video into a temporary job directory.
     job_dir = STORAGE_DIR / "current_job"
+
+    if job_dir.exists():
+        shutil.rmtree(job_dir)
 
     job_dir.mkdir(parents=True, exist_ok=True)
 
