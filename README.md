@@ -1,6 +1,6 @@
 # SatyaSetu front end
 
-## Run
+## Run ###
 - Demo: open `index.html` in a browser.
 - With the stub API: run `python server.py`, set `USE_MOCK: false` in `api.js`, then run `python -m http.server 5500` and open http://localhost:5500.
 
