@@ -1,0 +1,998 @@
+{
+    "video_id": "SS_ACTUAL_TEST_001",
+    "content_analysis": {
+        "schema_version": "1.0.0",
+        "video_id": "SS_ACTUAL_TEST_001",
+        "aggregated_content": {
+            "schema_version": "1.0.0",
+            "video_id": "SS_ACTUAL_TEST_001",
+            "created_at": "2027-01-01T18:08:39.453040+00:00",
+            "source": {
+                "manifest": {
+                    "status": "processed",
+                    "source": {
+                        "video_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\source.mp4",
+                        "title": "Sheikh Hasina Says 'I Will Try Again Next Month' After Being Blocked At Bangladesh Border | India",
+                        "platform": "Youtube",
+                        "video_id": "KiK4u5NCU2A",
+                        "uploader": "India Today",
+                        "source_url": "https://www.youtube.com/watch?v=KiK4u5NCU2A"
+                    },
+                    "video": {
+                        "duration": 150.767166,
+                        "size_bytes": 50785796,
+                        "format": "mov,mp4,m4a,3gp,3g2,mj2",
+                        "width": 1920,
+                        "height": 1080,
+                        "fps": "25000/1001",
+                        "video_codec": "h264",
+                        "audio_codec": "aac",
+                        "has_audio": true,
+                        "video_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\source.mp4"
+                    },
+                    "audio": {
+                        "available": true,
+                        "audio_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\audio.wav"
+                    },
+                    "frames": {
+                        "total_frames": 30,
+                        "frame_directory": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames",
+                        "items": [
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0001.jpg",
+                                "frame_number": 1,
+                                "timestamp_seconds": 0
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0002.jpg",
+                                "frame_number": 2,
+                                "timestamp_seconds": 5
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0003.jpg",
+                                "frame_number": 3,
+                                "timestamp_seconds": 10
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0004.jpg",
+                                "frame_number": 4,
+                                "timestamp_seconds": 15
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0005.jpg",
+                                "frame_number": 5,
+                                "timestamp_seconds": 20
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0006.jpg",
+                                "frame_number": 6,
+                                "timestamp_seconds": 25
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0007.jpg",
+                                "frame_number": 7,
+                                "timestamp_seconds": 30
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0008.jpg",
+                                "frame_number": 8,
+                                "timestamp_seconds": 35
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0009.jpg",
+                                "frame_number": 9,
+                                "timestamp_seconds": 40
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0010.jpg",
+                                "frame_number": 10,
+                                "timestamp_seconds": 45
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0011.jpg",
+                                "frame_number": 11,
+                                "timestamp_seconds": 50
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0012.jpg",
+                                "frame_number": 12,
+                                "timestamp_seconds": 55
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0013.jpg",
+                                "frame_number": 13,
+                                "timestamp_seconds": 60
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0014.jpg",
+                                "frame_number": 14,
+                                "timestamp_seconds": 65
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0015.jpg",
+                                "frame_number": 15,
+                                "timestamp_seconds": 70
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0016.jpg",
+                                "frame_number": 16,
+                                "timestamp_seconds": 75
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0017.jpg",
+                                "frame_number": 17,
+                                "timestamp_seconds": 80
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0018.jpg",
+                                "frame_number": 18,
+                                "timestamp_seconds": 85
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0019.jpg",
+                                "frame_number": 19,
+                                "timestamp_seconds": 90
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0020.jpg",
+                                "frame_number": 20,
+                                "timestamp_seconds": 95
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0021.jpg",
+                                "frame_number": 21,
+                                "timestamp_seconds": 100
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0022.jpg",
+                                "frame_number": 22,
+                                "timestamp_seconds": 105
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0023.jpg",
+                                "frame_number": 23,
+                                "timestamp_seconds": 110
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0024.jpg",
+                                "frame_number": 24,
+                                "timestamp_seconds": 115
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0025.jpg",
+                                "frame_number": 25,
+                                "timestamp_seconds": 120
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0026.jpg",
+                                "frame_number": 26,
+                                "timestamp_seconds": 125
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0027.jpg",
+                                "frame_number": 27,
+                                "timestamp_seconds": 130
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0028.jpg",
+                                "frame_number": 28,
+                                "timestamp_seconds": 135
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0029.jpg",
+                                "frame_number": 29,
+                                "timestamp_seconds": 140
+                            },
+                            {
+                                "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0030.jpg",
+                                "frame_number": 30,
+                                "timestamp_seconds": 145
+                            }
+                        ]
+                    }
+                },
+                "manifest_file": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\manifest.json",
+                "transcript_file": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\transcription.json"
+            },
+            "video_metadata": {
+                "duration_seconds": 150.767166,
+                "file_size_bytes": 50785796,
+                "format": "mov,mp4,m4a,3gp,3g2,mj2",
+                "resolution": "1920x1080",
+                "width": 1920,
+                "height": 1080,
+                "fps": "25000/1001",
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "has_audio": true
+            },
+            "speech": {
+                "available": true,
+                "primary_language": "en",
+                "language_probability": 0.671,
+                "segment_count": 30,
+                "full_transcript": "Story that we are breaking to you here on India Today.\nSo, Sheikh Hasina now says,\nI will try again, again, again next month.\nSheikh Hasina went up to the Petropoul-Beenapol border.\nShe reached the zero line.\nShe was cleared to go.\nBut then stones were hurled at her,\nis what sources are telling India Today.\nAnd she turned back.\nShe's back in the security fold,\nas you see in those images on your television screen.\nLet's hear her...\nThey won't let me in. The gates are shut on that side.\nWhy are they shutting the gates?\nWhy are they shutting the gates?\nThey have awarded me death sentence.\nEvery time they have come up with charges against me.\nThen why are they stopping me from getting into Bangladesh?\nDo you know what they have done?\nThey are constantly levelling accusations against me.\nWhy is it that I'm not being allowed to enter voluntarily when I want to?\nThey have told us something.\nThey have given us no information.\nInstead, they have just been opening fire.\nAnd I'm not the only person here.\nI have several other Awami leaders with me.\nYes, this is my country.\nI will continue.\nCourt and case, all are fake.\nIt is just false propaganda.",
+                "segments": [
+                    {
+                        "segment_id": "SEG_0001",
+                        "start": 0.0,
+                        "end": 3.0,
+                        "text": "Story that we are breaking to you here on India Today."
+                    },
+                    {
+                        "segment_id": "SEG_0002",
+                        "start": 3.08,
+                        "end": 5.2,
+                        "text": "So, Sheikh Hasina now says,"
+                    },
+                    {
+                        "segment_id": "SEG_0003",
+                        "start": 5.28,
+                        "end": 10.64,
+                        "text": "I will try again, again, again next month."
+                    },
+                    {
+                        "segment_id": "SEG_0004",
+                        "start": 10.72,
+                        "end": 15.44,
+                        "text": "Sheikh Hasina went up to the Petropoul-Beenapol border."
+                    },
+                    {
+                        "segment_id": "SEG_0005",
+                        "start": 15.52,
+                        "end": 17.24,
+                        "text": "She reached the zero line."
+                    },
+                    {
+                        "segment_id": "SEG_0006",
+                        "start": 17.32,
+                        "end": 19.44,
+                        "text": "She was cleared to go."
+                    },
+                    {
+                        "segment_id": "SEG_0007",
+                        "start": 19.52,
+                        "end": 21.2,
+                        "text": "But then stones were hurled at her,"
+                    },
+                    {
+                        "segment_id": "SEG_0008",
+                        "start": 21.28,
+                        "end": 23.16,
+                        "text": "is what sources are telling India Today."
+                    },
+                    {
+                        "segment_id": "SEG_0009",
+                        "start": 23.24,
+                        "end": 25.12,
+                        "text": "And she turned back."
+                    },
+                    {
+                        "segment_id": "SEG_0010",
+                        "start": 25.2,
+                        "end": 27.68,
+                        "text": "She's back in the security fold,"
+                    },
+                    {
+                        "segment_id": "SEG_0011",
+                        "start": 27.72,
+                        "end": 31.56,
+                        "text": "as you see in those images on your television screen."
+                    },
+                    {
+                        "segment_id": "SEG_0012",
+                        "start": 31.64,
+                        "end": 33.0,
+                        "text": "Let's hear her..."
+                    },
+                    {
+                        "segment_id": "SEG_0013",
+                        "start": 46.32,
+                        "end": 50.64,
+                        "text": "They won't let me in. The gates are shut on that side."
+                    },
+                    {
+                        "segment_id": "SEG_0014",
+                        "start": 50.72,
+                        "end": 52.32,
+                        "text": "Why are they shutting the gates?"
+                    },
+                    {
+                        "segment_id": "SEG_0015",
+                        "start": 52.36,
+                        "end": 54.64,
+                        "text": "Why are they shutting the gates?"
+                    },
+                    {
+                        "segment_id": "SEG_0016",
+                        "start": 54.72,
+                        "end": 59.56,
+                        "text": "They have awarded me death sentence."
+                    },
+                    {
+                        "segment_id": "SEG_0017",
+                        "start": 59.64,
+                        "end": 62.56,
+                        "text": "Every time they have come up with charges against me."
+                    },
+                    {
+                        "segment_id": "SEG_0018",
+                        "start": 62.64,
+                        "end": 66.12,
+                        "text": "Then why are they stopping me from getting into Bangladesh?"
+                    },
+                    {
+                        "segment_id": "SEG_0019",
+                        "start": 66.2,
+                        "end": 68.24,
+                        "text": "Do you know what they have done?"
+                    },
+                    {
+                        "segment_id": "SEG_0020",
+                        "start": 68.32,
+                        "end": 71.4,
+                        "text": "They are constantly levelling accusations against me."
+                    },
+                    {
+                        "segment_id": "SEG_0021",
+                        "start": 71.48,
+                        "end": 75.8,
+                        "text": "Why is it that I'm not being allowed to enter voluntarily when I want to?"
+                    },
+                    {
+                        "segment_id": "SEG_0022",
+                        "start": 75.88,
+                        "end": 79.56,
+                        "text": "They have told us something."
+                    },
+                    {
+                        "segment_id": "SEG_0023",
+                        "start": 79.56,
+                        "end": 86.68,
+                        "text": "They have given us no information."
+                    },
+                    {
+                        "segment_id": "SEG_0024",
+                        "start": 86.76,
+                        "end": 92.6,
+                        "text": "Instead, they have just been opening fire."
+                    },
+                    {
+                        "segment_id": "SEG_0025",
+                        "start": 92.68,
+                        "end": 94.24,
+                        "text": "And I'm not the only person here."
+                    },
+                    {
+                        "segment_id": "SEG_0026",
+                        "start": 94.32,
+                        "end": 96.6,
+                        "text": "I have several other Awami leaders with me."
+                    },
+                    {
+                        "segment_id": "SEG_0027",
+                        "start": 104.76,
+                        "end": 107.12,
+                        "text": "Yes, this is my country."
+                    },
+                    {
+                        "segment_id": "SEG_0028",
+                        "start": 107.12,
+                        "end": 110.2,
+                        "text": "I will continue."
+                    },
+                    {
+                        "segment_id": "SEG_0029",
+                        "start": 137.16,
+                        "end": 140.76,
+                        "text": "Court and case, all are fake."
+                    },
+                    {
+                        "segment_id": "SEG_0030",
+                        "start": 140.84,
+                        "end": 144.16,
+                        "text": "It is just false propaganda."
+                    }
+                ]
+            },
+            "visual_data": {
+                "frames_available": false,
+                "frame_count": 0,
+                "frame_references": [],
+                "ocr_available": false,
+                "ocr_status": "not_implemented",
+                "ocr_results": null
+            },
+            "analysis_status": {
+                "aggregation": "completed",
+                "context_analysis": "pending",
+                "claim_extraction": "pending",
+                "claim_classification": "pending",
+                "evidence_verification": "pending"
+            }
+        },
+        "context_analysis": {
+            "main_topic": "Sheikh Hasina's attempt to cross the border and allegations of border restrictions",
+            "content_category": [
+                "politics",
+                "social_issue"
+            ],
+            "content_intent": "persuasive",
+            "summary": "Sheikh Hasina, the Prime Minister of Bangladesh, claims she was denied entry into Bangladesh despite being cleared by border authorities, with accusations of false charges and death sentences being levied against her by the government of India, which she says is preventing her from entering her own country voluntarily.",
+            "key_entities": [
+                {
+                    "name": "Sheikh Hasina",
+                    "type": "person"
+                },
+                {
+                    "name": "Petropoul-Beenapol border",
+                    "type": "location"
+                },
+                {
+                    "name": "zero line",
+                    "type": "location"
+                },
+                {
+                    "name": "Awami leaders",
+                    "type": "group"
+                }
+            ],
+            "key_subjects": [
+                "border restrictions",
+                "false charges",
+                "death sentence allegations",
+                "political imprisonment",
+                "cross-border movement"
+            ],
+            "risk_indicators": [
+                "Sensational statements",
+                "Unspecified government announcements"
+            ],
+            "requires_fact_checking": true
+        },
+        "analysis_status": "completed"
+    },
+    "claim_extraction": {
+        "video_id": "SS_ACTUAL_TEST_001",
+        "language": "en",
+        "total_claims": 13,
+        "claims": [
+            {
+                "claim_id": "CLAIM_0001",
+                "claim_text": "Sheikh Hasina went up to the Petropoul-Beenapol border.",
+                "language": "en",
+                "source_segment_ids": [
+                    "SEG_0004"
+                ],
+                "timestamp": {
+                    "start": 10.72,
+                    "end": 15.44
+                }
+            },
+            {
+                "claim_id": "CLAIM_0002",
+                "claim_text": "She reached the zero line.",
+                "language": "en",
+                "source_segment_ids": [
+                    "SEG_0005"
+                ],
+                "timestamp": {
+                    "start": 15.52,
+                    "end": 17.24
+                }
+            },
+            {
+                "claim_id": "CLAIM_0003",
+                "claim_text": "She was cleared to go.",
+                "language": "en",
+                "source_segment_ids": [
+                    "SEG_0006"
+                ],
+                "timestamp": {
+                    "start": 17.32,
+                    "end": 19.44
+                }
+            },
+            {
+                "claim_id": "CLAIM_0004",
+                "claim_text": "Stones were hurled at her.",
+                "language": "en",
+                "source_segment_ids": [
+                    "SEG_0007"
+                ],
+                "timestamp": {
+                    "start": 19.52,
+                    "end": 21.2
+                }
+            },
+            {
+                "claim_id": "CLAIM_0005",
+                "claim_text": "She turned back.",
+                "language": "en",
+                "source_segment_ids": [
+                    "SEG_0009"
+                ],
+                "timestamp": {
+                    "start": 23.24,
+                    "end": 25.12
+                }
+            },
+            {
+                "claim_id": "CLAIM_0006",
+                "claim_text": "She's back in the security fold.",
+                "language": "en",
+                "source_segment_ids": [
+                    "SEG_0010"
+                ],
+                "timestamp": {
+                    "start": 25.2,
+                    "end": 27.68
+                }
+            },
+            {
+                "claim_id": "CLAIM_0007",
+                "claim_text": "They won't let me in. The gates are shut on that side.",
+                "language": "en",
+                "source_segment_ids": [
+                    "SEG_0013"
+                ],
+                "timestamp": {
+                    "start": 46.32,
+                    "end": 50.64
+                }
+            },
+            {
+                "claim_id": "CLAIM_0008",
+                "claim_text": "They have awarded me death sentence.",
+                "language": "en",
+                "source_segment_ids": [
+                    "SEG_0016"
+                ],
+                "timestamp": {
+                    "start": 54.72,
+                    "end": 59.56
+                }
+            },
+            {
+                "claim_id": "CLAIM_0009",
+                "claim_text": "Every time they have come up with charges against me.",
+                "language": "en",
+                "source_segment_ids": [
+                    "SEG_0017"
+                ],
+                "timestamp": {
+                    "start": 59.64,
+                    "end": 62.56
+                }
+            },
+            {
+                "claim_id": "CLAIM_0010",
+                "claim_text": "They are constantly levelling accusations against me.",
+                "language": "en",
+                "source_segment_ids": [
+                    "SEG_0020"
+                ],
+                "timestamp": {
+                    "start": 68.32,
+                    "end": 71.4
+                }
+            },
+            {
+                "claim_id": "CLAIM_0011",
+                "claim_text": "They have given us no information.",
+                "language": "en",
+                "source_segment_ids": [
+                    "SEG_0023"
+                ],
+                "timestamp": {
+                    "start": 79.56,
+                    "end": 86.68
+                }
+            },
+            {
+                "claim_id": "CLAIM_0012",
+                "claim_text": "Court and case, all are fake.",
+                "language": "en",
+                "source_segment_ids": [
+                    "SEG_0029"
+                ],
+                "timestamp": {
+                    "start": 137.16,
+                    "end": 140.76
+                }
+            },
+            {
+                "claim_id": "CLAIM_0013",
+                "claim_text": "It is just false propaganda.",
+                "language": "en",
+                "source_segment_ids": [
+                    "SEG_0030"
+                ],
+                "timestamp": {
+                    "start": 140.84,
+                    "end": 144.16
+                }
+            }
+        ],
+        "extraction_status": "completed"
+    },
+    "research_planning": {
+        "video_id": "SS_ACTUAL_TEST_001",
+        "total_claims": 13,
+        "total_research_plans": 13,
+        "research_plans": [
+            {
+                "claim_id": "CLAIM_0001",
+                "claim_subject": "Sheikh Hasina",
+                "claim_type": "social_issue",
+                "search_queries": [
+                    "Sheikh Hasina attempt to cross Petropoul-Beenapol border Bangladesh",
+                    "Sheikh Hasina denied entry Bangladesh border authorities",
+                    "Petropoul-Beenapol border zero line Bangladesh India"
+                ],
+                "preferred_source_types": [
+                    "Reputed news organizations",
+                    "Government websites of Bangladesh",
+                    "Official announcements from Indian border authorities"
+                ],
+                "investigation_questions": [
+                    "Did Sheikh Hasina physically attempt to cross the Petropoul-Beenapol border on the date mentioned in the video context?",
+                    "What specific border restrictions were applied by Bangladesh authorities that prevented Sheikh Hasina from entering the country?",
+                    "Are there official records or statements from the Indian government regarding death sentences or false charges against Sheikh Hasina?",
+                    "What is the current status of the Petropoul-Beenapol border and the zero line between Bangladesh and India?"
+                ],
+                "relevant_entities": [
+                    "Sheikh Hasina",
+                    "Petropoul-Beenapol border",
+                    "zero line",
+                    "Awami leaders",
+                    "Government of Bangladesh",
+                    "Government of India"
+                ],
+                "investigation_strategy": "Verify the claim by checking official border control records from Bangladesh, cross-referencing with Indian border authority statements, and reviewing credible news reports from the period mentioned in the video context (10.72-15.44 seconds). Focus on primary sources such as government announcements, border patrol logs, and verified news articles to confirm whether Sheikh Hasina attempted to cross the border and the specific restrictions applied."
+            },
+            {
+                "claim_id": "CLAIM_0002",
+                "claim_subject": "Sheikh Hasina reaching the zero line",
+                "claim_type": "social_issue",
+                "search_queries": [
+                    "Sheikh Hasina reached zero line border crossing Bangladesh India",
+                    "Petropoul-Beenapol border zero line entry attempt",
+                    "Sheikh Hasina cross border zero line verification"
+                ],
+                "preferred_source_types": [
+                    "Reputed news organizations",
+                    "Government border authority reports",
+                    "Official Bangladesh Prime Minister's Office statements"
+                ],
+                "investigation_questions": [
+                    "Did Sheikh Hasina physically cross the Petropoul-Beenapol border into Bangladesh?",
+                    "What is the official definition of the 'zero line' in the context of the Bangladesh-India border?",
+                    "Are there any verified reports of Sheikh Hasina reaching the zero line as claimed by her team?",
+                    "What border control procedures were followed during her attempted entry into Bangladesh?"
+                ],
+                "relevant_entities": [
+                    "Sheikh Hasina",
+                    "Petropoul-Beenapol border",
+                    "zero line",
+                    "Bangladesh-India border authority",
+                    "Bangladesh Prime Minister's Office"
+                ],
+                "investigation_strategy": "Verify the physical presence of Sheikh Hasina at the zero line using official border authority records and verified news reports. Cross-reference with government statements and international border monitoring data to confirm whether she reached the zero line as claimed. Check for any official documentation or witness accounts that could substantiate the claim."
+            },
+            {
+                "claim_id": "CLAIM_0003",
+                "claim_subject": "Sheikh Hasina's clearance to cross the border",
+                "claim_type": "government_announcement",
+                "search_queries": [
+                    "Sheikh Hasina cleared to enter Bangladesh border authorities",
+                    "Petropoul-Beenapol border clearance documentation",
+                    "Bangladesh border authorities permit for Sheikh Hasina"
+                ],
+                "preferred_source_types": [
+                    "Government websites",
+                    "Official ministry announcements",
+                    "Reputed news organizations"
+                ],
+                "investigation_questions": [
+                    "Did border authorities in Bangladesh issue a clearance document for Sheikh Hasina to cross the Petropoul-Beenapol border?",
+                    "What specific documentation or authorization was provided to Sheikh Hasina by Bangladesh border authorities?",
+                    "Are there official records or announcements confirming Sheikh Hasina's clearance to enter Bangladesh?"
+                ],
+                "relevant_entities": [
+                    "Sheikh Hasina",
+                    "Petropoul-Beenapol border",
+                    "Bangladesh border authorities"
+                ],
+                "investigation_strategy": "Verify the existence of official clearance documentation from Bangladesh border authorities for Sheikh Hasina's intended border crossing. Cross-reference with official government announcements, border control records, and credible news reports to confirm whether she was cleared to enter Bangladesh. Focus on primary sources such as government portals, official statements, and verified news outlets to ensure accuracy without assuming truthfulness of the claim."
+            },
+            {
+                "claim_id": "CLAIM_0004",
+                "claim_subject": "Stones being hurled at Sheikh Hasina",
+                "claim_type": "social_issue",
+                "search_queries": [
+                    "Sheikh Hasina stones hurled at her border crossing incident",
+                    "Petropoul-Beenapol border stones thrown incident",
+                    "Bangladesh Prime Minister border protest violence"
+                ],
+                "preferred_source_types": [
+                    "Reputed news organizations",
+                    "Government websites",
+                    "Official ministry announcements"
+                ],
+                "investigation_questions": [
+                    "Is there evidence of stone-throwing incidents reported by credible sources during Sheikh Hasina's attempted border crossing?",
+                    "What specific details do official reports or news outlets provide about the nature of the incident at the Petropoul-Beenapol border?",
+                    "Are there any official statements from Bangladesh or Indian authorities regarding the use of force or violence during Sheikh Hasina's border crossing attempt?"
+                ],
+                "relevant_entities": [
+                    "Sheikh Hasina",
+                    "Petropoul-Beenapol border",
+                    "Bangladesh government",
+                    "Indian government"
+                ],
+                "investigation_strategy": "Investigate by cross-referencing credible news reports from the time of the incident (around timestamp 19.52-21.2) with official statements from Bangladesh and India. Verify if the claim of stone-throwing is documented in primary sources such as video footage, eyewitness accounts, or official police reports. Check for any government announcements or media reports that specifically mention the incident to confirm the accuracy of the claim."
+            },
+            {
+                "claim_id": "CLAIM_0005",
+                "claim_subject": "Sheikh Hasina's attempt to cross the border",
+                "claim_type": "social_issue",
+                "search_queries": [
+                    "Sheikh Hasina denied entry Bangladesh border authorities 2024",
+                    "Petropoul-Beenapol border crossing incident Sheikh Hasina",
+                    "Bangladesh Prime Minister Sheikh Hasina turned back border crossing"
+                ],
+                "preferred_source_types": [
+                    "Reputed news organizations",
+                    "Government websites",
+                    "Official ministry announcements"
+                ],
+                "investigation_questions": [
+                    "Did Sheikh Hasina attempt to cross the Petropoul-Beenapol border into Bangladesh on the date specified in the video context?",
+                    "What specific border restrictions were applied to Sheikh Hasina during her attempted crossing?",
+                    "Are there official records or statements from Bangladesh's border authorities confirming she was turned back?",
+                    "What is the official stance of the Indian government regarding Sheikh Hasina's border crossing attempts?"
+                ],
+                "relevant_entities": [
+                    "Sheikh Hasina",
+                    "Petropoul-Beenapol border",
+                    "Bangladesh government",
+                    "Indian government",
+                    "Border authorities"
+                ],
+                "investigation_strategy": "Verify the claim by checking official border authority records and government statements from both Bangladesh and India regarding Sheikh Hasina's attempted border crossing. Cross-reference with reputable news reports that document the incident and any official announcements made by the border authorities. Focus on the specific timeframe mentioned in the video context (23.24-25.12) to ensure accuracy."
+            },
+            {
+                "claim_id": "CLAIM_0006",
+                "claim_subject": "Sheikh Hasina's return to the security forces",
+                "claim_type": "social_issue",
+                "search_queries": [
+                    "Sheikh Hasina back in security fold Bangladesh",
+                    "Sheikh Hasina return to police force Bangladesh",
+                    "Sheikh Hasina security forces Bangladesh recent update"
+                ],
+                "preferred_source_types": [
+                    "Reputed news organizations",
+                    "Government websites",
+                    "Official ministry announcements"
+                ],
+                "investigation_questions": [
+                    "Has Sheikh Hasina officially returned to the security forces in Bangladesh?",
+                    "What is the official status of Sheikh Hasina's involvement with security forces?",
+                    "Are there any government announcements regarding Sheikh Hasina's return to security forces?"
+                ],
+                "relevant_entities": [
+                    "Sheikh Hasina",
+                    "Bangladesh security forces",
+                    "Petropoul-Beenapol border",
+                    "zero line"
+                ],
+                "investigation_strategy": "Verify the claim by checking official government announcements, news reports from reputable sources, and security force statements. Cross-reference with recent statements from the Bangladesh government and international media to confirm if Sheikh Hasina has returned to the security forces."
+            },
+            {
+                "claim_id": "CLAIM_0007",
+                "claim_subject": "border restrictions preventing Sheikh Hasina from entering Bangladesh",
+                "claim_type": "social_issue",
+                "search_queries": [
+                    "Sheikh Hasina denied entry Bangladesh border authorities",
+                    "Petropoul-Beenapol border closure reports",
+                    "Bangladesh Prime Minister Sheikh Hasina cross-border movement restrictions"
+                ],
+                "preferred_source_types": [
+                    "Government websites of Bangladesh",
+                    "Official border control announcements",
+                    "Reputable news organizations",
+                    "Bangladesh Prime Ministry statements"
+                ],
+                "investigation_questions": [
+                    "Did border authorities of Bangladesh deny Sheikh Hasina entry despite her being cleared by authorities?",
+                    "What specific border restrictions are in place at the Petropoul-Beenapol border?",
+                    "Are there any official statements from the Bangladesh government regarding cross-border movement for Sheikh Hasina?",
+                    "What is the current status of the zero line border area in terms of access?"
+                ],
+                "relevant_entities": [
+                    "Sheikh Hasina",
+                    "Petropoul-Beenapol border",
+                    "zero line",
+                    "Bangladesh border authorities",
+                    "Awami leaders"
+                ],
+                "investigation_strategy": "Verify border authority records and official statements from Bangladesh regarding Sheikh Hasina's entry attempts. Cross-reference with news reports and government announcements to confirm if there are active border restrictions at the Petropoul-Beenapol border that prevent her from entering Bangladesh."
+            },
+            {
+                "claim_id": "CLAIM_0008",
+                "claim_subject": "death sentence",
+                "claim_type": "social_issue",
+                "search_queries": [
+                    "Sheikh Hasina death sentence allegations Bangladesh government",
+                    "Petropoul-Beenapol border restrictions Prime Minister of Bangladesh",
+                    "false charges against Sheikh Hasina by Indian government"
+                ],
+                "preferred_source_types": [
+                    "Government websites",
+                    "Reputed news organizations",
+                    "Official ministry announcements"
+                ],
+                "investigation_questions": [
+                    "Has the Bangladesh government officially awarded a death sentence to Sheikh Hasina?",
+                    "What is the legal status of Sheikh Hasina in Bangladesh according to official records?",
+                    "Are there any credible reports of death sentences being levied against Sheikh Hasina by the Indian government?"
+                ],
+                "relevant_entities": [
+                    "Sheikh Hasina",
+                    "Petropoul-Beenapol border",
+                    "Bangladesh government",
+                    "Indian government"
+                ],
+                "investigation_strategy": "Verify the existence of a death sentence award by checking official government records and legal documents from Bangladesh. Cross-reference with credible news reports and official statements from both Bangladesh and India regarding any legal proceedings or charges against Sheikh Hasina. Confirm whether the death sentence is a formal legal ruling or a political accusation."
+            },
+            {
+                "claim_id": "CLAIM_0009",
+                "claim_subject": "Sheikh Hasina's allegations of being charged repeatedly by authorities",
+                "claim_type": "social_issue",
+                "search_queries": [
+                    "Sheikh Hasina repeated charges against her by Bangladesh government",
+                    "Sheikh Hasina political imprisonment claims Bangladesh authorities",
+                    "Sheikh Hasina denied entry Bangladesh border restrictions official reports"
+                ],
+                "preferred_source_types": [
+                    "Government websites of Bangladesh",
+                    "Official statements from Bangladesh Prime Ministry",
+                    "Reputable news organizations",
+                    "International human rights organizations"
+                ],
+                "investigation_questions": [
+                    "Has Sheikh Hasina been formally charged with any specific offenses by the Bangladesh government?",
+                    "What is the official stance of the Bangladesh government on Sheikh Hasina's border entry attempts?",
+                    "Are there documented cases of repeated charges against Sheikh Hasina by Bangladesh authorities?",
+                    "What is the current status of Sheikh Hasina's legal proceedings in Bangladesh?"
+                ],
+                "relevant_entities": [
+                    "Sheikh Hasina",
+                    "Bangladesh government",
+                    "Bangladesh Prime Ministry",
+                    "Petropoul-Beenapol border",
+                    "zero line"
+                ],
+                "investigation_strategy": "Verify the claim by checking official government records and statements from the Bangladesh Prime Ministry regarding Sheikh Hasina's legal status and border entry attempts. Cross-reference with reputable news reports and international human rights organizations for any documented cases of repeated charges against Sheikh Hasina. Ensure all information is sourced from authoritative channels to confirm the accuracy of the allegations."
+            },
+            {
+                "claim_id": "CLAIM_0010",
+                "claim_subject": "Sheikh Hasina",
+                "claim_type": "social_issue",
+                "search_queries": [
+                    "Sheikh Hasina denied entry to Bangladesh border restrictions",
+                    "Sheikh Hasina false charges allegations against her",
+                    "Sheikh Hasina death sentence claims by Indian government"
+                ],
+                "preferred_source_types": [
+                    "Reputed news organizations",
+                    "Government websites",
+                    "Official ministry announcements"
+                ],
+                "investigation_questions": [
+                    "Has Sheikh Hasina been denied entry into Bangladesh by border authorities?",
+                    "Are there any false charges levied against Sheikh Hasina by the Indian government?",
+                    "Has the Indian government issued death sentences against Sheikh Hasina?",
+                    "What is the current status of Sheikh Hasina's cross-border movement attempts?"
+                ],
+                "relevant_entities": [
+                    "Sheikh Hasina",
+                    "Petropoul-Beenapol border",
+                    "zero line",
+                    "Awami leaders"
+                ],
+                "investigation_strategy": "Verify the claim by checking official border authority records for entry denials, reviewing Indian government statements regarding false charges and death sentences, and confirming cross-border movement attempts through reputable news outlets and official government announcements."
+            },
+            {
+                "claim_id": "CLAIM_0011",
+                "claim_subject": "The government's response to the claim that Sheikh Hasina was denied entry into Bangladesh",
+                "claim_type": "government_announcement",
+                "search_queries": [
+                    "Bangladesh government response to Sheikh Hasina border entry denial",
+                    "Official statement from Bangladesh Prime Ministry on cross-border movement",
+                    "Bangladesh border authorities clearance for Sheikh Hasina"
+                ],
+                "preferred_source_types": [
+                    "Government websites",
+                    "Official ministry announcements",
+                    "Reputed news organizations"
+                ],
+                "investigation_questions": [
+                    "Did the Bangladesh government issue any official statement regarding Sheikh Hasina's border entry denial?",
+                    "What specific information did the Bangladesh government provide about the border clearance process for Sheikh Hasina?",
+                    "Are there any official records or announcements from the Bangladesh border authorities that confirm Sheikh Hasina's clearance for entry?"
+                ],
+                "relevant_entities": [
+                    "Sheikh Hasina",
+                    "Bangladesh government",
+                    "Bangladesh Prime Ministry",
+                    "Bangladesh border authorities",
+                    "Petropoul-Beenapol border"
+                ],
+                "investigation_strategy": "Investigate official government communications from Bangladesh regarding Sheikh Hasina's border entry status. Check for official statements, announcements, or clearance records from the Bangladesh government and border authorities. Cross-reference with reputable news reports that may have documented the government's response to the claim."
+            },
+            {
+                "claim_id": "CLAIM_0012",
+                "claim_subject": "Court and case documents being fake",
+                "claim_type": "social_issue",
+                "search_queries": [
+                    "Are all court cases related to Sheikh Hasina's border incident fake?",
+                    "Verification of court documents for Sheikh Hasina's cross-border attempt",
+                    "Bangladesh government verification of legal cases against Sheikh Hasina"
+                ],
+                "preferred_source_types": [
+                    "Government websites",
+                    "Official ministry announcements",
+                    "Reputed news organizations",
+                    "Legal databases"
+                ],
+                "investigation_questions": [
+                    "What are the official records of court cases involving Sheikh Hasina's border incident?",
+                    "Has the Bangladesh government verified the authenticity of court documents related to her cross-border attempt?",
+                    "Are there any credible reports of court cases being fabricated against Sheikh Hasina?"
+                ],
+                "relevant_entities": [
+                    "Sheikh Hasina",
+                    "Petropoul-Beenapol border",
+                    "Bangladesh government",
+                    "Indian government"
+                ],
+                "investigation_strategy": "Verify the authenticity of court documents by cross-referencing with official government records and legal databases. Check for official statements from Bangladesh's legal authorities regarding the validity of court cases. Consult reputable news outlets for reports on court proceedings and government responses to allegations of fake cases."
+            },
+            {
+                "claim_id": "CLAIM_0013",
+                "claim_subject": "The claim that the statement 'It is just false propaganda.' is a false statement about Sheikh Hasina's attempt to cross the border and allegations of border restrictions",
+                "claim_type": "social_issue",
+                "search_queries": [
+                    "Sheikh Hasina denied entry Bangladesh border authorities official statement",
+                    "Petropoul-Beenapol border restrictions Bangladesh India",
+                    "false charges against Sheikh Hasina political imprisonment Bangladesh",
+                    "Sheikh Hasina cross-border movement India Bangladesh government response"
+                ],
+                "preferred_source_types": [
+                    "Government websites of Bangladesh",
+                    "Official announcements from Indian government",
+                    "Reputable news organizations",
+                    "International human rights organizations"
+                ],
+                "investigation_questions": [
+                    "What official statements have been made by Bangladesh's border authorities regarding Sheikh Hasina's attempt to cross the border?",
+                    "Are there any documented cases of false charges or death sentences levied against Sheikh Hasina by the Indian government?",
+                    "What is the current status of border restrictions at the Petropoul-Beenapol border between Bangladesh and India?",
+                    "Has there been any official confirmation of political imprisonment of Sheikh Hasina by the Indian government?"
+                ],
+                "relevant_entities": [
+                    "Sheikh Hasina",
+                    "Petropoul-Beenapol border",
+                    "Bangladesh government",
+                    "Indian government",
+                    "Awami leaders"
+                ],
+                "investigation_strategy": "Verify the claim by cross-referencing official border authority statements with government announcements from both Bangladesh and India. Check for documented cases of false charges or death sentences against Sheikh Hasina through reputable news sources and international human rights organizations. Confirm the current status of border restrictions at the Petropoul-Beenapol border using official government data and recent news reports."
+            }
+        ],
+        "planning_status": "completed"
+    },
+    "pipeline_status": "completed"
+}

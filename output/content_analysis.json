@@ -1,0 +1,452 @@
+{
+    "schema_version": "1.0.0",
+    "video_id": "SS_ACTUAL_TEST_001",
+    "aggregated_content": {
+        "schema_version": "1.0.0",
+        "video_id": "SS_ACTUAL_TEST_001",
+        "created_at": "2027-01-01T18:08:39.453040+00:00",
+        "source": {
+            "manifest": {
+                "status": "processed",
+                "source": {
+                    "video_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\source.mp4",
+                    "title": "Sheikh Hasina Says 'I Will Try Again Next Month' After Being Blocked At Bangladesh Border | India",
+                    "platform": "Youtube",
+                    "video_id": "KiK4u5NCU2A",
+                    "uploader": "India Today",
+                    "source_url": "https://www.youtube.com/watch?v=KiK4u5NCU2A"
+                },
+                "video": {
+                    "duration": 150.767166,
+                    "size_bytes": 50785796,
+                    "format": "mov,mp4,m4a,3gp,3g2,mj2",
+                    "width": 1920,
+                    "height": 1080,
+                    "fps": "25000/1001",
+                    "video_codec": "h264",
+                    "audio_codec": "aac",
+                    "has_audio": true,
+                    "video_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\source.mp4"
+                },
+                "audio": {
+                    "available": true,
+                    "audio_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\audio.wav"
+                },
+                "frames": {
+                    "total_frames": 30,
+                    "frame_directory": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames",
+                    "items": [
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0001.jpg",
+                            "frame_number": 1,
+                            "timestamp_seconds": 0
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0002.jpg",
+                            "frame_number": 2,
+                            "timestamp_seconds": 5
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0003.jpg",
+                            "frame_number": 3,
+                            "timestamp_seconds": 10
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0004.jpg",
+                            "frame_number": 4,
+                            "timestamp_seconds": 15
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0005.jpg",
+                            "frame_number": 5,
+                            "timestamp_seconds": 20
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0006.jpg",
+                            "frame_number": 6,
+                            "timestamp_seconds": 25
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0007.jpg",
+                            "frame_number": 7,
+                            "timestamp_seconds": 30
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0008.jpg",
+                            "frame_number": 8,
+                            "timestamp_seconds": 35
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0009.jpg",
+                            "frame_number": 9,
+                            "timestamp_seconds": 40
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0010.jpg",
+                            "frame_number": 10,
+                            "timestamp_seconds": 45
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0011.jpg",
+                            "frame_number": 11,
+                            "timestamp_seconds": 50
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0012.jpg",
+                            "frame_number": 12,
+                            "timestamp_seconds": 55
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0013.jpg",
+                            "frame_number": 13,
+                            "timestamp_seconds": 60
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0014.jpg",
+                            "frame_number": 14,
+                            "timestamp_seconds": 65
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0015.jpg",
+                            "frame_number": 15,
+                            "timestamp_seconds": 70
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0016.jpg",
+                            "frame_number": 16,
+                            "timestamp_seconds": 75
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0017.jpg",
+                            "frame_number": 17,
+                            "timestamp_seconds": 80
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0018.jpg",
+                            "frame_number": 18,
+                            "timestamp_seconds": 85
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0019.jpg",
+                            "frame_number": 19,
+                            "timestamp_seconds": 90
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0020.jpg",
+                            "frame_number": 20,
+                            "timestamp_seconds": 95
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0021.jpg",
+                            "frame_number": 21,
+                            "timestamp_seconds": 100
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0022.jpg",
+                            "frame_number": 22,
+                            "timestamp_seconds": 105
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0023.jpg",
+                            "frame_number": 23,
+                            "timestamp_seconds": 110
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0024.jpg",
+                            "frame_number": 24,
+                            "timestamp_seconds": 115
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0025.jpg",
+                            "frame_number": 25,
+                            "timestamp_seconds": 120
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0026.jpg",
+                            "frame_number": 26,
+                            "timestamp_seconds": 125
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0027.jpg",
+                            "frame_number": 27,
+                            "timestamp_seconds": 130
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0028.jpg",
+                            "frame_number": 28,
+                            "timestamp_seconds": 135
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0029.jpg",
+                            "frame_number": 29,
+                            "timestamp_seconds": 140
+                        },
+                        {
+                            "frame_path": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\frames\\frame_0030.jpg",
+                            "frame_number": 30,
+                            "timestamp_seconds": 145
+                        }
+                    ]
+                }
+            },
+            "manifest_file": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\manifest.json",
+            "transcript_file": "D:\\PROJECT\\satya-setu\\storage\\video_processing\\current_job\\transcription.json"
+        },
+        "video_metadata": {
+            "duration_seconds": 150.767166,
+            "file_size_bytes": 50785796,
+            "format": "mov,mp4,m4a,3gp,3g2,mj2",
+            "resolution": "1920x1080",
+            "width": 1920,
+            "height": 1080,
+            "fps": "25000/1001",
+            "video_codec": "h264",
+            "audio_codec": "aac",
+            "has_audio": true
+        },
+        "speech": {
+            "available": true,
+            "primary_language": "en",
+            "language_probability": 0.671,
+            "segment_count": 30,
+            "full_transcript": "Story that we are breaking to you here on India Today.\nSo, Sheikh Hasina now says,\nI will try again, again, again next month.\nSheikh Hasina went up to the Petropoul-Beenapol border.\nShe reached the zero line.\nShe was cleared to go.\nBut then stones were hurled at her,\nis what sources are telling India Today.\nAnd she turned back.\nShe's back in the security fold,\nas you see in those images on your television screen.\nLet's hear her...\nThey won't let me in. The gates are shut on that side.\nWhy are they shutting the gates?\nWhy are they shutting the gates?\nThey have awarded me death sentence.\nEvery time they have come up with charges against me.\nThen why are they stopping me from getting into Bangladesh?\nDo you know what they have done?\nThey are constantly levelling accusations against me.\nWhy is it that I'm not being allowed to enter voluntarily when I want to?\nThey have told us something.\nThey have given us no information.\nInstead, they have just been opening fire.\nAnd I'm not the only person here.\nI have several other Awami leaders with me.\nYes, this is my country.\nI will continue.\nCourt and case, all are fake.\nIt is just false propaganda.",
+            "segments": [
+                {
+                    "segment_id": "SEG_0001",
+                    "start": 0.0,
+                    "end": 3.0,
+                    "text": "Story that we are breaking to you here on India Today."
+                },
+                {
+                    "segment_id": "SEG_0002",
+                    "start": 3.08,
+                    "end": 5.2,
+                    "text": "So, Sheikh Hasina now says,"
+                },
+                {
+                    "segment_id": "SEG_0003",
+                    "start": 5.28,
+                    "end": 10.64,
+                    "text": "I will try again, again, again next month."
+                },
+                {
+                    "segment_id": "SEG_0004",
+                    "start": 10.72,
+                    "end": 15.44,
+                    "text": "Sheikh Hasina went up to the Petropoul-Beenapol border."
+                },
+                {
+                    "segment_id": "SEG_0005",
+                    "start": 15.52,
+                    "end": 17.24,
+                    "text": "She reached the zero line."
+                },
+                {
+                    "segment_id": "SEG_0006",
+                    "start": 17.32,
+                    "end": 19.44,
+                    "text": "She was cleared to go."
+                },
+                {
+                    "segment_id": "SEG_0007",
+                    "start": 19.52,
+                    "end": 21.2,
+                    "text": "But then stones were hurled at her,"
+                },
+                {
+                    "segment_id": "SEG_0008",
+                    "start": 21.28,
+                    "end": 23.16,
+                    "text": "is what sources are telling India Today."
+                },
+                {
+                    "segment_id": "SEG_0009",
+                    "start": 23.24,
+                    "end": 25.12,
+                    "text": "And she turned back."
+                },
+                {
+                    "segment_id": "SEG_0010",
+                    "start": 25.2,
+                    "end": 27.68,
+                    "text": "She's back in the security fold,"
+                },
+                {
+                    "segment_id": "SEG_0011",
+                    "start": 27.72,
+                    "end": 31.56,
+                    "text": "as you see in those images on your television screen."
+                },
+                {
+                    "segment_id": "SEG_0012",
+                    "start": 31.64,
+                    "end": 33.0,
+                    "text": "Let's hear her..."
+                },
+                {
+                    "segment_id": "SEG_0013",
+                    "start": 46.32,
+                    "end": 50.64,
+                    "text": "They won't let me in. The gates are shut on that side."
+                },
+                {
+                    "segment_id": "SEG_0014",
+                    "start": 50.72,
+                    "end": 52.32,
+                    "text": "Why are they shutting the gates?"
+                },
+                {
+                    "segment_id": "SEG_0015",
+                    "start": 52.36,
+                    "end": 54.64,
+                    "text": "Why are they shutting the gates?"
+                },
+                {
+                    "segment_id": "SEG_0016",
+                    "start": 54.72,
+                    "end": 59.56,
+                    "text": "They have awarded me death sentence."
+                },
+                {
+                    "segment_id": "SEG_0017",
+                    "start": 59.64,
+                    "end": 62.56,
+                    "text": "Every time they have come up with charges against me."
+                },
+                {
+                    "segment_id": "SEG_0018",
+                    "start": 62.64,
+                    "end": 66.12,
+                    "text": "Then why are they stopping me from getting into Bangladesh?"
+                },
+                {
+                    "segment_id": "SEG_0019",
+                    "start": 66.2,
+                    "end": 68.24,
+                    "text": "Do you know what they have done?"
+                },
+                {
+                    "segment_id": "SEG_0020",
+                    "start": 68.32,
+                    "end": 71.4,
+                    "text": "They are constantly levelling accusations against me."
+                },
+                {
+                    "segment_id": "SEG_0021",
+                    "start": 71.48,
+                    "end": 75.8,
+                    "text": "Why is it that I'm not being allowed to enter voluntarily when I want to?"
+                },
+                {
+                    "segment_id": "SEG_0022",
+                    "start": 75.88,
+                    "end": 79.56,
+                    "text": "They have told us something."
+                },
+                {
+                    "segment_id": "SEG_0023",
+                    "start": 79.56,
+                    "end": 86.68,
+                    "text": "They have given us no information."
+                },
+                {
+                    "segment_id": "SEG_0024",
+                    "start": 86.76,
+                    "end": 92.6,
+                    "text": "Instead, they have just been opening fire."
+                },
+                {
+                    "segment_id": "SEG_0025",
+                    "start": 92.68,
+                    "end": 94.24,
+                    "text": "And I'm not the only person here."
+                },
+                {
+                    "segment_id": "SEG_0026",
+                    "start": 94.32,
+                    "end": 96.6,
+                    "text": "I have several other Awami leaders with me."
+                },
+                {
+                    "segment_id": "SEG_0027",
+                    "start": 104.76,
+                    "end": 107.12,
+                    "text": "Yes, this is my country."
+                },
+                {
+                    "segment_id": "SEG_0028",
+                    "start": 107.12,
+                    "end": 110.2,
+                    "text": "I will continue."
+                },
+                {
+                    "segment_id": "SEG_0029",
+                    "start": 137.16,
+                    "end": 140.76,
+                    "text": "Court and case, all are fake."
+                },
+                {
+                    "segment_id": "SEG_0030",
+                    "start": 140.84,
+                    "end": 144.16,
+                    "text": "It is just false propaganda."
+                }
+            ]
+        },
+        "visual_data": {
+            "frames_available": false,
+            "frame_count": 0,
+            "frame_references": [],
+            "ocr_available": false,
+            "ocr_status": "not_implemented",
+            "ocr_results": null
+        },
+        "analysis_status": {
+            "aggregation": "completed",
+            "context_analysis": "pending",
+            "claim_extraction": "pending",
+            "claim_classification": "pending",
+            "evidence_verification": "pending"
+        }
+    },
+    "context_analysis": {
+        "main_topic": "Sheikh Hasina's attempt to cross the border and allegations of border restrictions",
+        "content_category": [
+            "politics",
+            "social_issue"
+        ],
+        "content_intent": "persuasive",
+        "summary": "Sheikh Hasina, the Prime Minister of Bangladesh, claims she was denied entry into Bangladesh despite being cleared by border authorities, with accusations of false charges and death sentences being levied against her by the government of India, which she says is preventing her from entering her own country voluntarily.",
+        "key_entities": [
+            {
+                "name": "Sheikh Hasina",
+                "type": "person"
+            },
+            {
+                "name": "Petropoul-Beenapol border",
+                "type": "location"
+            },
+            {
+                "name": "zero line",
+                "type": "location"
+            },
+            {
+                "name": "Awami leaders",
+                "type": "group"
+            }
+        ],
+        "key_subjects": [
+            "border restrictions",
+            "false charges",
+            "death sentence allegations",
+            "political imprisonment",
+            "cross-border movement"
+        ],
+        "risk_indicators": [
+            "Sensational statements",
+            "Unspecified government announcements"
+        ],
+        "requires_fact_checking": true
+    },
+    "analysis_status": "completed"
+}

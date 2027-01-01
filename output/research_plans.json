@@ -1,0 +1,378 @@
+{
+    "video_id": "SS_ACTUAL_TEST_001",
+    "total_claims": 13,
+    "total_research_plans": 13,
+    "research_plans": [
+        {
+            "claim_id": "CLAIM_0001",
+            "claim_subject": "Sheikh Hasina",
+            "claim_type": "social_issue",
+            "search_queries": [
+                "Sheikh Hasina attempt to cross Petropoul-Beenapol border Bangladesh",
+                "Sheikh Hasina denied entry Bangladesh border authorities",
+                "Petropoul-Beenapol border zero line Bangladesh India"
+            ],
+            "preferred_source_types": [
+                "Reputed news organizations",
+                "Government websites of Bangladesh",
+                "Official announcements from Indian border authorities"
+            ],
+            "investigation_questions": [
+                "Did Sheikh Hasina physically attempt to cross the Petropoul-Beenapol border on the date mentioned in the video context?",
+                "What specific border restrictions were applied by Bangladesh authorities that prevented Sheikh Hasina from entering the country?",
+                "Are there official records or statements from the Indian government regarding death sentences or false charges against Sheikh Hasina?",
+                "What is the current status of the Petropoul-Beenapol border and the zero line between Bangladesh and India?"
+            ],
+            "relevant_entities": [
+                "Sheikh Hasina",
+                "Petropoul-Beenapol border",
+                "zero line",
+                "Awami leaders",
+                "Government of Bangladesh",
+                "Government of India"
+            ],
+            "investigation_strategy": "Verify the claim by checking official border control records from Bangladesh, cross-referencing with Indian border authority statements, and reviewing credible news reports from the period mentioned in the video context (10.72-15.44 seconds). Focus on primary sources such as government announcements, border patrol logs, and verified news articles to confirm whether Sheikh Hasina attempted to cross the border and the specific restrictions applied."
+        },
+        {
+            "claim_id": "CLAIM_0002",
+            "claim_subject": "Sheikh Hasina reaching the zero line",
+            "claim_type": "social_issue",
+            "search_queries": [
+                "Sheikh Hasina reached zero line border crossing Bangladesh India",
+                "Petropoul-Beenapol border zero line entry attempt",
+                "Sheikh Hasina cross border zero line verification"
+            ],
+            "preferred_source_types": [
+                "Reputed news organizations",
+                "Government border authority reports",
+                "Official Bangladesh Prime Minister's Office statements"
+            ],
+            "investigation_questions": [
+                "Did Sheikh Hasina physically cross the Petropoul-Beenapol border into Bangladesh?",
+                "What is the official definition of the 'zero line' in the context of the Bangladesh-India border?",
+                "Are there any verified reports of Sheikh Hasina reaching the zero line as claimed by her team?",
+                "What border control procedures were followed during her attempted entry into Bangladesh?"
+            ],
+            "relevant_entities": [
+                "Sheikh Hasina",
+                "Petropoul-Beenapol border",
+                "zero line",
+                "Bangladesh-India border authority",
+                "Bangladesh Prime Minister's Office"
+            ],
+            "investigation_strategy": "Verify the physical presence of Sheikh Hasina at the zero line using official border authority records and verified news reports. Cross-reference with government statements and international border monitoring data to confirm whether she reached the zero line as claimed. Check for any official documentation or witness accounts that could substantiate the claim."
+        },
+        {
+            "claim_id": "CLAIM_0003",
+            "claim_subject": "Sheikh Hasina's clearance to cross the border",
+            "claim_type": "government_announcement",
+            "search_queries": [
+                "Sheikh Hasina cleared to enter Bangladesh border authorities",
+                "Petropoul-Beenapol border clearance documentation",
+                "Bangladesh border authorities permit for Sheikh Hasina"
+            ],
+            "preferred_source_types": [
+                "Government websites",
+                "Official ministry announcements",
+                "Reputed news organizations"
+            ],
+            "investigation_questions": [
+                "Did border authorities in Bangladesh issue a clearance document for Sheikh Hasina to cross the Petropoul-Beenapol border?",
+                "What specific documentation or authorization was provided to Sheikh Hasina by Bangladesh border authorities?",
+                "Are there official records or announcements confirming Sheikh Hasina's clearance to enter Bangladesh?"
+            ],
+            "relevant_entities": [
+                "Sheikh Hasina",
+                "Petropoul-Beenapol border",
+                "Bangladesh border authorities"
+            ],
+            "investigation_strategy": "Verify the existence of official clearance documentation from Bangladesh border authorities for Sheikh Hasina's intended border crossing. Cross-reference with official government announcements, border control records, and credible news reports to confirm whether she was cleared to enter Bangladesh. Focus on primary sources such as government portals, official statements, and verified news outlets to ensure accuracy without assuming truthfulness of the claim."
+        },
+        {
+            "claim_id": "CLAIM_0004",
+            "claim_subject": "Stones being hurled at Sheikh Hasina",
+            "claim_type": "social_issue",
+            "search_queries": [
+                "Sheikh Hasina stones hurled at her border crossing incident",
+                "Petropoul-Beenapol border stones thrown incident",
+                "Bangladesh Prime Minister border protest violence"
+            ],
+            "preferred_source_types": [
+                "Reputed news organizations",
+                "Government websites",
+                "Official ministry announcements"
+            ],
+            "investigation_questions": [
+                "Is there evidence of stone-throwing incidents reported by credible sources during Sheikh Hasina's attempted border crossing?",
+                "What specific details do official reports or news outlets provide about the nature of the incident at the Petropoul-Beenapol border?",
+                "Are there any official statements from Bangladesh or Indian authorities regarding the use of force or violence during Sheikh Hasina's border crossing attempt?"
+            ],
+            "relevant_entities": [
+                "Sheikh Hasina",
+                "Petropoul-Beenapol border",
+                "Bangladesh government",
+                "Indian government"
+            ],
+            "investigation_strategy": "Investigate by cross-referencing credible news reports from the time of the incident (around timestamp 19.52-21.2) with official statements from Bangladesh and India. Verify if the claim of stone-throwing is documented in primary sources such as video footage, eyewitness accounts, or official police reports. Check for any government announcements or media reports that specifically mention the incident to confirm the accuracy of the claim."
+        },
+        {
+            "claim_id": "CLAIM_0005",
+            "claim_subject": "Sheikh Hasina's attempt to cross the border",
+            "claim_type": "social_issue",
+            "search_queries": [
+                "Sheikh Hasina denied entry Bangladesh border authorities 2024",
+                "Petropoul-Beenapol border crossing incident Sheikh Hasina",
+                "Bangladesh Prime Minister Sheikh Hasina turned back border crossing"
+            ],
+            "preferred_source_types": [
+                "Reputed news organizations",
+                "Government websites",
+                "Official ministry announcements"
+            ],
+            "investigation_questions": [
+                "Did Sheikh Hasina attempt to cross the Petropoul-Beenapol border into Bangladesh on the date specified in the video context?",
+                "What specific border restrictions were applied to Sheikh Hasina during her attempted crossing?",
+                "Are there official records or statements from Bangladesh's border authorities confirming she was turned back?",
+                "What is the official stance of the Indian government regarding Sheikh Hasina's border crossing attempts?"
+            ],
+            "relevant_entities": [
+                "Sheikh Hasina",
+                "Petropoul-Beenapol border",
+                "Bangladesh government",
+                "Indian government",
+                "Border authorities"
+            ],
+            "investigation_strategy": "Verify the claim by checking official border authority records and government statements from both Bangladesh and India regarding Sheikh Hasina's attempted border crossing. Cross-reference with reputable news reports that document the incident and any official announcements made by the border authorities. Focus on the specific timeframe mentioned in the video context (23.24-25.12) to ensure accuracy."
+        },
+        {
+            "claim_id": "CLAIM_0006",
+            "claim_subject": "Sheikh Hasina's return to the security forces",
+            "claim_type": "social_issue",
+            "search_queries": [
+                "Sheikh Hasina back in security fold Bangladesh",
+                "Sheikh Hasina return to police force Bangladesh",
+                "Sheikh Hasina security forces Bangladesh recent update"
+            ],
+            "preferred_source_types": [
+                "Reputed news organizations",
+                "Government websites",
+                "Official ministry announcements"
+            ],
+            "investigation_questions": [
+                "Has Sheikh Hasina officially returned to the security forces in Bangladesh?",
+                "What is the official status of Sheikh Hasina's involvement with security forces?",
+                "Are there any government announcements regarding Sheikh Hasina's return to security forces?"
+            ],
+            "relevant_entities": [
+                "Sheikh Hasina",
+                "Bangladesh security forces",
+                "Petropoul-Beenapol border",
+                "zero line"
+            ],
+            "investigation_strategy": "Verify the claim by checking official government announcements, news reports from reputable sources, and security force statements. Cross-reference with recent statements from the Bangladesh government and international media to confirm if Sheikh Hasina has returned to the security forces."
+        },
+        {
+            "claim_id": "CLAIM_0007",
+            "claim_subject": "border restrictions preventing Sheikh Hasina from entering Bangladesh",
+            "claim_type": "social_issue",
+            "search_queries": [
+                "Sheikh Hasina denied entry Bangladesh border authorities",
+                "Petropoul-Beenapol border closure reports",
+                "Bangladesh Prime Minister Sheikh Hasina cross-border movement restrictions"
+            ],
+            "preferred_source_types": [
+                "Government websites of Bangladesh",
+                "Official border control announcements",
+                "Reputable news organizations",
+                "Bangladesh Prime Ministry statements"
+            ],
+            "investigation_questions": [
+                "Did border authorities of Bangladesh deny Sheikh Hasina entry despite her being cleared by authorities?",
+                "What specific border restrictions are in place at the Petropoul-Beenapol border?",
+                "Are there any official statements from the Bangladesh government regarding cross-border movement for Sheikh Hasina?",
+                "What is the current status of the zero line border area in terms of access?"
+            ],
+            "relevant_entities": [
+                "Sheikh Hasina",
+                "Petropoul-Beenapol border",
+                "zero line",
+                "Bangladesh border authorities",
+                "Awami leaders"
+            ],
+            "investigation_strategy": "Verify border authority records and official statements from Bangladesh regarding Sheikh Hasina's entry attempts. Cross-reference with news reports and government announcements to confirm if there are active border restrictions at the Petropoul-Beenapol border that prevent her from entering Bangladesh."
+        },
+        {
+            "claim_id": "CLAIM_0008",
+            "claim_subject": "death sentence",
+            "claim_type": "social_issue",
+            "search_queries": [
+                "Sheikh Hasina death sentence allegations Bangladesh government",
+                "Petropoul-Beenapol border restrictions Prime Minister of Bangladesh",
+                "false charges against Sheikh Hasina by Indian government"
+            ],
+            "preferred_source_types": [
+                "Government websites",
+                "Reputed news organizations",
+                "Official ministry announcements"
+            ],
+            "investigation_questions": [
+                "Has the Bangladesh government officially awarded a death sentence to Sheikh Hasina?",
+                "What is the legal status of Sheikh Hasina in Bangladesh according to official records?",
+                "Are there any credible reports of death sentences being levied against Sheikh Hasina by the Indian government?"
+            ],
+            "relevant_entities": [
+                "Sheikh Hasina",
+                "Petropoul-Beenapol border",
+                "Bangladesh government",
+                "Indian government"
+            ],
+            "investigation_strategy": "Verify the existence of a death sentence award by checking official government records and legal documents from Bangladesh. Cross-reference with credible news reports and official statements from both Bangladesh and India regarding any legal proceedings or charges against Sheikh Hasina. Confirm whether the death sentence is a formal legal ruling or a political accusation."
+        },
+        {
+            "claim_id": "CLAIM_0009",
+            "claim_subject": "Sheikh Hasina's allegations of being charged repeatedly by authorities",
+            "claim_type": "social_issue",
+            "search_queries": [
+                "Sheikh Hasina repeated charges against her by Bangladesh government",
+                "Sheikh Hasina political imprisonment claims Bangladesh authorities",
+                "Sheikh Hasina denied entry Bangladesh border restrictions official reports"
+            ],
+            "preferred_source_types": [
+                "Government websites of Bangladesh",
+                "Official statements from Bangladesh Prime Ministry",
+                "Reputable news organizations",
+                "International human rights organizations"
+            ],
+            "investigation_questions": [
+                "Has Sheikh Hasina been formally charged with any specific offenses by the Bangladesh government?",
+                "What is the official stance of the Bangladesh government on Sheikh Hasina's border entry attempts?",
+                "Are there documented cases of repeated charges against Sheikh Hasina by Bangladesh authorities?",
+                "What is the current status of Sheikh Hasina's legal proceedings in Bangladesh?"
+            ],
+            "relevant_entities": [
+                "Sheikh Hasina",
+                "Bangladesh government",
+                "Bangladesh Prime Ministry",
+                "Petropoul-Beenapol border",
+                "zero line"
+            ],
+            "investigation_strategy": "Verify the claim by checking official government records and statements from the Bangladesh Prime Ministry regarding Sheikh Hasina's legal status and border entry attempts. Cross-reference with reputable news reports and international human rights organizations for any documented cases of repeated charges against Sheikh Hasina. Ensure all information is sourced from authoritative channels to confirm the accuracy of the allegations."
+        },
+        {
+            "claim_id": "CLAIM_0010",
+            "claim_subject": "Sheikh Hasina",
+            "claim_type": "social_issue",
+            "search_queries": [
+                "Sheikh Hasina denied entry to Bangladesh border restrictions",
+                "Sheikh Hasina false charges allegations against her",
+                "Sheikh Hasina death sentence claims by Indian government"
+            ],
+            "preferred_source_types": [
+                "Reputed news organizations",
+                "Government websites",
+                "Official ministry announcements"
+            ],
+            "investigation_questions": [
+                "Has Sheikh Hasina been denied entry into Bangladesh by border authorities?",
+                "Are there any false charges levied against Sheikh Hasina by the Indian government?",
+                "Has the Indian government issued death sentences against Sheikh Hasina?",
+                "What is the current status of Sheikh Hasina's cross-border movement attempts?"
+            ],
+            "relevant_entities": [
+                "Sheikh Hasina",
+                "Petropoul-Beenapol border",
+                "zero line",
+                "Awami leaders"
+            ],
+            "investigation_strategy": "Verify the claim by checking official border authority records for entry denials, reviewing Indian government statements regarding false charges and death sentences, and confirming cross-border movement attempts through reputable news outlets and official government announcements."
+        },
+        {
+            "claim_id": "CLAIM_0011",
+            "claim_subject": "The government's response to the claim that Sheikh Hasina was denied entry into Bangladesh",
+            "claim_type": "government_announcement",
+            "search_queries": [
+                "Bangladesh government response to Sheikh Hasina border entry denial",
+                "Official statement from Bangladesh Prime Ministry on cross-border movement",
+                "Bangladesh border authorities clearance for Sheikh Hasina"
+            ],
+            "preferred_source_types": [
+                "Government websites",
+                "Official ministry announcements",
+                "Reputed news organizations"
+            ],
+            "investigation_questions": [
+                "Did the Bangladesh government issue any official statement regarding Sheikh Hasina's border entry denial?",
+                "What specific information did the Bangladesh government provide about the border clearance process for Sheikh Hasina?",
+                "Are there any official records or announcements from the Bangladesh border authorities that confirm Sheikh Hasina's clearance for entry?"
+            ],
+            "relevant_entities": [
+                "Sheikh Hasina",
+                "Bangladesh government",
+                "Bangladesh Prime Ministry",
+                "Bangladesh border authorities",
+                "Petropoul-Beenapol border"
+            ],
+            "investigation_strategy": "Investigate official government communications from Bangladesh regarding Sheikh Hasina's border entry status. Check for official statements, announcements, or clearance records from the Bangladesh government and border authorities. Cross-reference with reputable news reports that may have documented the government's response to the claim."
+        },
+        {
+            "claim_id": "CLAIM_0012",
+            "claim_subject": "Court and case documents being fake",
+            "claim_type": "social_issue",
+            "search_queries": [
+                "Are all court cases related to Sheikh Hasina's border incident fake?",
+                "Verification of court documents for Sheikh Hasina's cross-border attempt",
+                "Bangladesh government verification of legal cases against Sheikh Hasina"
+            ],
+            "preferred_source_types": [
+                "Government websites",
+                "Official ministry announcements",
+                "Reputed news organizations",
+                "Legal databases"
+            ],
+            "investigation_questions": [
+                "What are the official records of court cases involving Sheikh Hasina's border incident?",
+                "Has the Bangladesh government verified the authenticity of court documents related to her cross-border attempt?",
+                "Are there any credible reports of court cases being fabricated against Sheikh Hasina?"
+            ],
+            "relevant_entities": [
+                "Sheikh Hasina",
+                "Petropoul-Beenapol border",
+                "Bangladesh government",
+                "Indian government"
+            ],
+            "investigation_strategy": "Verify the authenticity of court documents by cross-referencing with official government records and legal databases. Check for official statements from Bangladesh's legal authorities regarding the validity of court cases. Consult reputable news outlets for reports on court proceedings and government responses to allegations of fake cases."
+        },
+        {
+            "claim_id": "CLAIM_0013",
+            "claim_subject": "The claim that the statement 'It is just false propaganda.' is a false statement about Sheikh Hasina's attempt to cross the border and allegations of border restrictions",
+            "claim_type": "social_issue",
+            "search_queries": [
+                "Sheikh Hasina denied entry Bangladesh border authorities official statement",
+                "Petropoul-Beenapol border restrictions Bangladesh India",
+                "false charges against Sheikh Hasina political imprisonment Bangladesh",
+                "Sheikh Hasina cross-border movement India Bangladesh government response"
+            ],
+            "preferred_source_types": [
+                "Government websites of Bangladesh",
+                "Official announcements from Indian government",
+                "Reputable news organizations",
+                "International human rights organizations"
+            ],
+            "investigation_questions": [
+                "What official statements have been made by Bangladesh's border authorities regarding Sheikh Hasina's attempt to cross the border?",
+                "Are there any documented cases of false charges or death sentences levied against Sheikh Hasina by the Indian government?",
+                "What is the current status of border restrictions at the Petropoul-Beenapol border between Bangladesh and India?",
+                "Has there been any official confirmation of political imprisonment of Sheikh Hasina by the Indian government?"
+            ],
+            "relevant_entities": [
+                "Sheikh Hasina",
+                "Petropoul-Beenapol border",
+                "Bangladesh government",
+                "Indian government",
+                "Awami leaders"
+            ],
+            "investigation_strategy": "Verify the claim by cross-referencing official border authority statements with government announcements from both Bangladesh and India. Check for documented cases of false charges or death sentences against Sheikh Hasina through reputable news sources and international human rights organizations. Confirm the current status of border restrictions at the Petropoul-Beenapol border using official government data and recent news reports."
+        }
+    ],
+    "planning_status": "completed"
+}

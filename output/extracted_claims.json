@@ -1,0 +1,164 @@
+{
+    "video_id": "SS_ACTUAL_TEST_001",
+    "language": "en",
+    "total_claims": 13,
+    "claims": [
+        {
+            "claim_id": "CLAIM_0001",
+            "claim_text": "Sheikh Hasina went up to the Petropoul-Beenapol border.",
+            "language": "en",
+            "source_segment_ids": [
+                "SEG_0004"
+            ],
+            "timestamp": {
+                "start": 10.72,
+                "end": 15.44
+            }
+        },
+        {
+            "claim_id": "CLAIM_0002",
+            "claim_text": "She reached the zero line.",
+            "language": "en",
+            "source_segment_ids": [
+                "SEG_0005"
+            ],
+            "timestamp": {
+                "start": 15.52,
+                "end": 17.24
+            }
+        },
+        {
+            "claim_id": "CLAIM_0003",
+            "claim_text": "She was cleared to go.",
+            "language": "en",
+            "source_segment_ids": [
+                "SEG_0006"
+            ],
+            "timestamp": {
+                "start": 17.32,
+                "end": 19.44
+            }
+        },
+        {
+            "claim_id": "CLAIM_0004",
+            "claim_text": "Stones were hurled at her.",
+            "language": "en",
+            "source_segment_ids": [
+                "SEG_0007"
+            ],
+            "timestamp": {
+                "start": 19.52,
+                "end": 21.2
+            }
+        },
+        {
+            "claim_id": "CLAIM_0005",
+            "claim_text": "She turned back.",
+            "language": "en",
+            "source_segment_ids": [
+                "SEG_0009"
+            ],
+            "timestamp": {
+                "start": 23.24,
+                "end": 25.12
+            }
+        },
+        {
+            "claim_id": "CLAIM_0006",
+            "claim_text": "She's back in the security fold.",
+            "language": "en",
+            "source_segment_ids": [
+                "SEG_0010"
+            ],
+            "timestamp": {
+                "start": 25.2,
+                "end": 27.68
+            }
+        },
+        {
+            "claim_id": "CLAIM_0007",
+            "claim_text": "They won't let me in. The gates are shut on that side.",
+            "language": "en",
+            "source_segment_ids": [
+                "SEG_0013"
+            ],
+            "timestamp": {
+                "start": 46.32,
+                "end": 50.64
+            }
+        },
+        {
+            "claim_id": "CLAIM_0008",
+            "claim_text": "They have awarded me death sentence.",
+            "language": "en",
+            "source_segment_ids": [
+                "SEG_0016"
+            ],
+            "timestamp": {
+                "start": 54.72,
+                "end": 59.56
+            }
+        },
+        {
+            "claim_id": "CLAIM_0009",
+            "claim_text": "Every time they have come up with charges against me.",
+            "language": "en",
+            "source_segment_ids": [
+                "SEG_0017"
+            ],
+            "timestamp": {
+                "start": 59.64,
+                "end": 62.56
+            }
+        },
+        {
+            "claim_id": "CLAIM_0010",
+            "claim_text": "They are constantly levelling accusations against me.",
+            "language": "en",
+            "source_segment_ids": [
+                "SEG_0020"
+            ],
+            "timestamp": {
+                "start": 68.32,
+                "end": 71.4
+            }
+        },
+        {
+            "claim_id": "CLAIM_0011",
+            "claim_text": "They have given us no information.",
+            "language": "en",
+            "source_segment_ids": [
+                "SEG_0023"
+            ],
+            "timestamp": {
+                "start": 79.56,
+                "end": 86.68
+            }
+        },
+        {
+            "claim_id": "CLAIM_0012",
+            "claim_text": "Court and case, all are fake.",
+            "language": "en",
+            "source_segment_ids": [
+                "SEG_0029"
+            ],
+            "timestamp": {
+                "start": 137.16,
+                "end": 140.76
+            }
+        },
+        {
+            "claim_id": "CLAIM_0013",
+            "claim_text": "It is just false propaganda.",
+            "language": "en",
+            "source_segment_ids": [
+                "SEG_0030"
+            ],
+            "timestamp": {
+                "start": 140.84,
+                "end": 144.16
+            }
+        }
+    ],
+    "extraction_status": "completed"
+}
